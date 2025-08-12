@@ -27,3 +27,11 @@
 - route that returns movies
 - ?100 movies, maybe lazy loading, random order?
 - **return**: `[media,...]`
+
+
+---
+
+### /api/media/series
+- route that returns series
+- ?100 series, maybe lazy loading, random order?
+- **return**: `[media,...]`
