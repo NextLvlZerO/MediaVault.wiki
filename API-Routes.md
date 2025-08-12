@@ -8,8 +8,9 @@
   "type": "<type>",
   "title": "<title>",
   "details": "<details>",
-  "poster": "<poster url (base64 mögl, aber weniger sinnvoll)>"
-  "rating": "<rating>"
+  "poster": "<poster url (base64 mögl, aber weniger sinnvoll)>",
+  "rating": "<rating>",
+  "amount": "<Anzahl der verfügbaren Kopien>"
 }
 ```
 
