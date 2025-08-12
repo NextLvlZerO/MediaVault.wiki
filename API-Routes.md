@@ -1,9 +1,23 @@
 # Media
 
+### Objects
+
+- *media*: 
+```json
+{
+  "type": "<type>",
+  "title": "<title>",
+  "details": "<details>",
+  "poster": "<poster url (base64 mögl, aber weniger sinnvoll)>"
+  "rating": "<rating>"
+}
+```
+
+--- 
 
 ### /api/media/best-rated [GET]
 - route that returns best 10 rated movies
-- **return**: `[media,...]` ([[Media | media]])
+- **return**: `[media,...]` (*media* object see media)
 
 ---
 
