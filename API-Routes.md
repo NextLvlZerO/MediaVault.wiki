@@ -2,8 +2,8 @@
 
 ### Objects
 
-- *media*: 
-```json
+- **Media:**
+```json 
 {
   "type": "<type>",
   "title": "<title>",
