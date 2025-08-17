@@ -49,4 +49,30 @@
 ---
 
 # Backend
+
+### Springboot
+
+
+
+#### Models:
+- User
+- Media
+- Watchlist
+- History
+- Subscriptions
+
+- UserFriendsWith
+
+---
+
+### Services:
+
+---
+
+### Controller-APIs:
+- 
+
+
+### MVP CLI (stress test)
+
 ---
