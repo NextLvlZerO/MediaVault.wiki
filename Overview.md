@@ -10,8 +10,8 @@
 ### General
 
 #### Profile Page:
-- Lend history
-- Watchlist
+- Lend history o
+- Watchlist o
 - Friendlist
 - Add friend functionality
 
@@ -24,15 +24,15 @@
 ### Media
 
 #### Homepage:
-- Media views
+- Media views o
 - Search functionality
 - Filter functionality
 
 #### Medium Page:
-- Details
-- Lend now functionality
+- Details o
+- Lend now functionality o
 - Wait for medium?
-- Write review
+- Write review o
 
 #### Checkout Page:
 - Lending media
