@@ -70,8 +70,17 @@
 ---
 
 ### Controller-APIs:
-- 
+- /api/media/best-rated [GET]
+- /api/media/movies [GET]
+- /api/media/series [GET]
+- /api/media/item?<title> [GET]
+- /api/media/reviews?<title> [GET]
+- /api/media/review?<title> [POST]
+- /api/user/watchlist [GET]
+- /api/user/watchlist?<title> [PUT]
+- /api/user/history [GET]
 
+---
 
 ### MVP CLI (stress test)
 
