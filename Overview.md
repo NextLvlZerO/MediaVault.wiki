@@ -55,16 +55,17 @@
 
 
 #### Models:
-- User (username, password (hash))
-- Media (amount, price, title, summary, length)
-- CurrentlyLending (user, media, date)
-- Watchlist (user, media)
-- History (user, media, date)
-- Subscriptions (user, type, date)
+- user (user_id, username, password (hash))
+- media (media_id, type, title, is_adult, start_year, runtime_minutes, amount, price)
+- media_genres (media_id, genre)
+- currently_lending (lending_id, user_id, media_id, date)
+- watchlist (watchlist_id ,user_id, media_id)
+- history (history_id, user_id, media_id, date)
+- subscription (subscription_id, user_id, type, active, expire_date)
 
-- UserFriendsWith (user, user, date)
-- Messages (user, user, message, date)
-- Ratings (user, media, rating, date, verified, title, details)
+- user_friends_with (friends_with_id, user1_id, user2_id)
+- message (message_id, user1_id, user2_id, message, date)
+- rating (rating_id, user_id, media_id, rating, date, verified, title, details)
 
 
 ---
