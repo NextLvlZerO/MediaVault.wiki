@@ -57,11 +57,14 @@
 #### Models:
 - User
 - Media
+- CurrentlyLending
 - Watchlist
 - History
 - Subscriptions
 
 - UserFriendsWith
+- Messages
+
 
 ---
 
