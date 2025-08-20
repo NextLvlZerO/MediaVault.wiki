@@ -55,15 +55,16 @@
 
 
 #### Models:
-- User
-- Media
-- CurrentlyLending
-- Watchlist
-- History
-- Subscriptions
+- User (username, password (hash))
+- Media (amount, price, title, summary, length)
+- CurrentlyLending (user, media, date)
+- Watchlist (user, media)
+- History (user, media, date)
+- Subscriptions (user, type, date)
 
-- UserFriendsWith
-- Messages
+- UserFriendsWith (user, user, date)
+- Messages (user, user, message, date)
+- Ratings (user, media, rating, date, verified, title, details)
 
 
 ---
