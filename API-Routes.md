@@ -110,6 +110,8 @@
 ### /api/user/watchlist?<title> [PUT]
 - route that adds or removes media item from watchlist (isOnWatchlist ? remove : add)
 
+---
+
 # History
 
 ### /api/user/history [GET]
@@ -118,6 +120,32 @@
 - **return**:
 ```
 [Media, ...]
+```
+
+---
+
+# Login
+
+### /api/login [GET]
+- route that returns 200 and jwt cookie if credentials match
+- **body**:
+```json
+{
+  "username": "<username>",
+  "password": "<password hash>"
+}
+```
+
+---
+
+### /api/register [POST]
+- route that returns 200 if credentials can be registered
+- **body**:
+```json
+{
+  "username": "<username>",
+  "password": "<password hash>"
+}
 ```
 
 
