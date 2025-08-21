@@ -73,7 +73,7 @@
 ---
 
 
-### /api/v1/media/reviews?media-id="id" [GET]
+### /api/v1/media/{id}/reviews [GET]
 - route that returns all reviews for media item
 - **return**:
 ```json
