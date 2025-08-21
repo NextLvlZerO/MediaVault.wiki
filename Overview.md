@@ -56,7 +56,7 @@
 
 #### Models:
 - user (user_id, username, password (hash))
-- media (media_id, type, title, is_adult, start_year, runtime_minutes, amount, price)
+- media (media_id, title, description, is_adult, release_date, genres, poster, amount, price, average_rating)
 - media_genres (media_id, genre)
 - currently_lending (lending_id, user_id, media_id, date)
 - watchlist (watchlist_id ,user_id, media_id)
