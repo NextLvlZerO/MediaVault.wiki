@@ -65,7 +65,7 @@
 
 - user_friends_with (friends_with_id, user1_id, user2_id)
 - message (message_id, user1_id, user2_id, message, date)
-- rating (rating_id, user_id, media_id, rating, date, verified, title, details)
+- review (rating_id, title, details, user_id, media_id, rating, date, verified)
 
 
 ---
