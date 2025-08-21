@@ -73,7 +73,7 @@
 ---
 
 
-### /api/v1/media/reviews/"id" [GET]
+### /api/v1/review/get-for-media/"id" [GET]
 - route that returns all reviews for media item
 - **return**:
 ```json
@@ -90,7 +90,7 @@
 
 ---
 
-### /api/v1/media/review/"id" [POST]
+### /api/v1/media/review/create/"id" [POST]
 - route that puts new review
 - **body**:
 ```json
