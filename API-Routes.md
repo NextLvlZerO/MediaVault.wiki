@@ -100,7 +100,7 @@
 {
   "title": "<review title>",
   "details": "<review body text>",
-  "rating": "<Number 1-5>"
+  "rating": <Number 1-5>
 }
 ```
 
