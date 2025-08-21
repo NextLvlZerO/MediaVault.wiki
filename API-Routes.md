@@ -63,7 +63,6 @@
 - **return**: 
 ```json
 {
-  "id": "<backend_id>",
   "type": "<type>",
   "title": "<title>",
   "details": "<details>",
