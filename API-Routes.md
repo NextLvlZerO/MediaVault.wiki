@@ -17,7 +17,7 @@
 
 --- 
 
-### /api/v1/media/movies/best-rated?amount="amount of return items" [GET]
+### /api/v1/media/movies/best-rated?page="number of page"&page-size="size of page" [GET]
 - route that returns best <amount> rated movies
 - **return**:
 ```
@@ -27,7 +27,7 @@
 ---
 
 
-### /api/v1/media/movies/all?amount="amount of return item" [GET]
+### /api/v1/media/movies/all?page="number of page"&page-size="size of page" [GET]
 - route that returns movies
 - **return**:
 ```
@@ -37,7 +37,7 @@
 
 ---
 
-### /api/v1/media/series/all?amount="amount of return item" [GET]
+### /api/v1/media/series/all?page="number of page"&page-size="size of page" [GET]
 - route that returns series
 - **return**:
 ```
