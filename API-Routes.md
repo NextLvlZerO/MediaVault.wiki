@@ -48,7 +48,7 @@
 
 
 ### /api/v1/media/search?query="mediatitle" [GET]
-- route that returns 1-10 items with matching query title (maybe just check for substring)
+- route that returns 1-5 items with matching query title (maybe just check for substring)
 - **return**:
 ```
 [Media, ...]
