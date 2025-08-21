@@ -99,7 +99,6 @@
 - **body**:
 ```json
 {
-  "user": "<username> won't be needed, cause username should be in jwt",
   "title": "<review title>",
   "details": "<review body text>",
   "rating": "<Number 1-5>"
