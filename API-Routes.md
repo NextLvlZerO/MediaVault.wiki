@@ -5,6 +5,7 @@
 - **Media:**
 ```json 
 {
+  "id": "<backend_id>",
   "type": "<type>",
   "title": "<title>",
   "details": "<details>",
@@ -16,8 +17,8 @@
 
 --- 
 
-### /api/media/best-rated [GET]
-- route that returns best 10 rated movies
+### /api/v1/media/movies/best-rated?amount=<amount of return items> [GET]
+- route that returns best <amount> rated movies
 - **return**:
 ```
 [Media, ...]
@@ -26,9 +27,8 @@
 ---
 
 
-### /api/media/movies [GET]
+### /api/v1/media/movies/all?amount=<amount of return item> [GET]
 - route that returns movies
-- ?100 movies, maybe lazy loading, random order?
 - **return**:
 ```
 [Media, ...]
@@ -37,9 +37,8 @@
 
 ---
 
-### /api/media/series [GET]
+### /api/v1/media/series/all?amount=<amount of return item> [GET]
 - route that returns series
-- ?100 series, maybe lazy loading, random order?
 - **return**:
 ```
 [Media, ...]
@@ -49,7 +48,7 @@
 
 # Item
 
-### /api/media/item?<title> [GET]
+### /api/v1/media/item/<id> [GET]
 - route that returns details for media item
 - **return**: 
 ```json
@@ -64,9 +63,8 @@
 ---
 
 
-### /api/media/reviews?<title> [GET]
+### /api/v1/media/reviews/<id> [GET]
 - route that returns all reviews for media item
-- param title is the title of the media
 - **return**:
 ```json
 [
@@ -82,7 +80,7 @@
 
 ---
 
-### /api/media/review?<title> [POST]
+### /api/v1/media/review/<id> [POST]
 - route that puts new review
 - **body**:
 ```json
@@ -98,7 +96,7 @@
 
 # Watchlist
 
-### /api/user/watchlist [GET]
+### /api/v1/user/<id>/watchlist [GET]
 - route that returns user watchlist
 - **return**:
 ```
@@ -107,16 +105,24 @@
 
 ---
 
-### /api/user/watchlist?<title> [PUT]
+### /api/v1/user/<id>/watchlist?id=<media item id> [PUT]
 - route that adds or removes media item from watchlist (isOnWatchlist ? remove : add)
 
 ---
 
 # History
 
-### /api/user/history [GET]
+### /api/v1/user/<id>/history [GET]
 - route that returns user lend history
 - *media items should be dynamically added to the history when lent*
+- **return**:
+```
+[Media, ...]
+```
+---
+
+### /api/v1/user/<id>/currently-lending [GET]
+- route that returns currently lending media
 - **return**:
 ```
 [Media, ...]
@@ -124,9 +130,14 @@
 
 ---
 
+### /api/v1/user/<id>/expand?media-id=<id for media item> [POST]
+- route that lets the user expand the lending time for an item he is currently lending (needs to be checked via backend :)
+
+---
+
 # Login
 
-### /api/login [GET]
+### /api/v1/login [GET]
 - route that returns 200 and jwt cookie if credentials match
 - **body**:
 ```json
@@ -138,7 +149,7 @@
 
 ---
 
-### /api/register [POST]
+### /api/v1/register [POST]
 - route that returns 200 if credentials can be registered
 - **body**:
 ```json
