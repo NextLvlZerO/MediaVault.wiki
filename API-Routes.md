@@ -17,7 +17,7 @@
 
 --- 
 
-### /api/v1/media/movies/best-rated?amount=<amount of return items> [GET]
+### /api/v1/media/movies/best-rated?amount="amount of return items" [GET]
 - route that returns best <amount> rated movies
 - **return**:
 ```
@@ -27,7 +27,7 @@
 ---
 
 
-### /api/v1/media/movies/all?amount=<amount of return item> [GET]
+### /api/v1/media/movies/all?amount="amount of return item" [GET]
 - route that returns movies
 - **return**:
 ```
@@ -37,7 +37,7 @@
 
 ---
 
-### /api/v1/media/series/all?amount=<amount of return item> [GET]
+### /api/v1/media/series/all?amount="amount of return item" [GET]
 - route that returns series
 - **return**:
 ```
@@ -48,7 +48,7 @@
 
 # Item
 
-### /api/v1/media/item/<id> [GET]
+### /api/v1/media/item/"id" [GET]
 - route that returns details for media item
 - **return**: 
 ```json
@@ -63,7 +63,7 @@
 ---
 
 
-### /api/v1/media/reviews/<id> [GET]
+### /api/v1/media/reviews/"id" [GET]
 - route that returns all reviews for media item
 - **return**:
 ```json
@@ -80,7 +80,7 @@
 
 ---
 
-### /api/v1/media/review/<id> [POST]
+### /api/v1/media/review/"id" [POST]
 - route that puts new review
 - **body**:
 ```json
@@ -96,7 +96,7 @@
 
 # Watchlist
 
-### /api/v1/user/<id>/watchlist [GET]
+### /api/v1/user/"id"/watchlist [GET]
 - route that returns user watchlist
 - **return**:
 ```
@@ -105,14 +105,14 @@
 
 ---
 
-### /api/v1/user/<id>/watchlist?id=<media item id> [PUT]
+### /api/v1/user/"id"/watchlist?media-id="media item id" [PUT]
 - route that adds or removes media item from watchlist (isOnWatchlist ? remove : add)
 
 ---
 
 # History
 
-### /api/v1/user/<id>/history [GET]
+### /api/v1/user/"id"/history [GET]
 - route that returns user lend history
 - *media items should be dynamically added to the history when lent*
 - **return**:
@@ -121,7 +121,7 @@
 ```
 ---
 
-### /api/v1/user/<id>/currently-lending [GET]
+### /api/v1/user/"id"/currently-lending [GET]
 - route that returns currently lending media
 - **return**:
 ```
@@ -130,7 +130,7 @@
 
 ---
 
-### /api/v1/user/<id>/expand?media-id=<id for media item> [POST]
+### /api/v1/user/"id"/expand?media-id="id for media item" [POST]
 - route that lets the user expand the lending time for an item he is currently lending (needs to be checked via backend :)
 
 ---
