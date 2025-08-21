@@ -62,9 +62,8 @@
 - route that returns details for media item
 - **return**: 
 ```json
+Media + 
 {
-  "title": "<title>",
-  "details": "<media summary>",
   "available": "<true/false>",
   "price": "<price>"
  }
