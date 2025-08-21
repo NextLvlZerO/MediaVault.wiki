@@ -90,7 +90,7 @@
 
 ---
 
-### /api/v1/media/review/create/"id" [POST]
+### /api/v1/media/{id}/review/create/ [POST]
 - route that puts new review
 - **body**:
 ```json
