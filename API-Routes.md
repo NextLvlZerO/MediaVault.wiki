@@ -83,9 +83,8 @@
 ```json
 [
   {
-    "user": "<username>",
     "title": "<review title>",
-    "details": "<review body text>"
+    "details": "<review body text>",
     "rating": "<Number 1-5>",
     "verified": "<user lent this item in the past ? true : false>"
   }, {}
