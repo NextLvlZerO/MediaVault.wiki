@@ -112,7 +112,7 @@
 
 # Watchlist
 
-### /api/v1/user/"id"/watchlist [GET]
+### /api/v1/user/{id}/watchlist [GET]
 - route that returns user watchlist
 - **return**:
 ```
@@ -121,14 +121,14 @@
 
 ---
 
-### /api/v1/user/"id"/watchlist?media-id="media item id" [PUT]
+### /api/v1/user/{id}/watchlist/media/{id} [PUT]
 - route that adds or removes media item from watchlist (isOnWatchlist ? remove : add)
 
 ---
 
 # History
 
-### /api/v1/user/"id"/history [GET]
+### /api/v1/user/{id}/history [GET]
 - route that returns user lend history
 - *media items should be dynamically added to the history when lent*
 - **return**:
@@ -137,7 +137,7 @@
 ```
 ---
 
-### /api/v1/user/"id"/currently-lending [GET]
+### /api/v1/user/{id}/currently-lending [GET]
 - route that returns currently lending media
 - **return**:
 ```
@@ -146,7 +146,7 @@
 
 ---
 
-### /api/v1/user/"id"/expand?media-id="id for media item" [POST]
+### /api/v1/user/{id}/expand/media/{id} [POST]
 - route that lets the user expand the lending time for an item he is currently lending (needs to be checked via backend :)
 
 ---
