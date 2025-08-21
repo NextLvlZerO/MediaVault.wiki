@@ -75,15 +75,15 @@
 ---
 
 ### Controller-APIs:
-- /api/media/best-rated [GET]
-- /api/media/movies [GET]
-- /api/media/series [GET] (optional)
-- /api/media/item?<title> [GET]
-- /api/media/reviews?<title> [GET]
-- /api/media/review?<title> [POST]
-- /api/user/watchlist [GET]
-- /api/user/watchlist?<title> [PUT]
-- /api/user/history [GET]
+- /api/v1/media/best-rated [GET]
+- /api/v1/media/movies [GET]
+- /api/v1/media/series [GET] (optional)
+- /api/v1/media/item?<title> [GET]
+- /api/v1/media/reviews?<title> [GET]
+- /api/v1/media/review?<title> [POST]
+- /api/v1/user/watchlist [GET]
+- /api/v1/user/watchlist?<title> [PUT]
+- /api/v1/user/history [GET]
 
 ---
 
