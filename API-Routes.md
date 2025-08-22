@@ -204,11 +204,23 @@
 
 ### /api/v1/user/{id}/lend/media/{id} [POST]
 - route that lets the user lend an item
-
+- **body**: 
+```json
+{
+  "days": "Number"
+}
+```
+  
 ---
 
 ### /api/v1/user/{id}/expand/media/{id} [PUT]
 - route that lets the user expand the lending time for an item he is currently lending (needs to be checked via backend :)
+- **body**: 
+```json
+{
+  "days": "Number"
+}
+```
 
 ---
 
