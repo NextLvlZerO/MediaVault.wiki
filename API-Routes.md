@@ -212,6 +212,11 @@
 
 ---
 
+### /api/v1/user/{id}/accept-user/{id2} [PUT]
+- route that accepts friend request to user (adds the ids to the friends-with table, deletes ids from request table)
+
+---
+
 ### /api/v1/user/{id}/friends [GET]
 - route that gets all friends of user
 - **return**:
