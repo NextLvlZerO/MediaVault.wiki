@@ -161,11 +161,6 @@
 
 ---
 
-### /api/v1/user/{id}/expand/media/{id} [POST]
-- route that lets the user expand the lending time for an item he is currently lending (needs to be checked via backend :)
-
----
-
 # Login
 
 ### /api/v1/login [GET]
@@ -204,6 +199,16 @@
   "username": "<username>"
 }
 ```
+
+---
+
+### /api/v1/user/{id}/lend/media/{id} [POST]
+- route that lets the user lend an item
+
+---
+
+### /api/v1/user/{id}/expand/media/{id} [PUT]
+- route that lets the user expand the lending time for an item he is currently lending (needs to be checked via backend :)
 
 ---
 
