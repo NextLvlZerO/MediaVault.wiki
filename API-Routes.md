@@ -64,7 +64,7 @@
 
 ---
 
-### /api/v1/media/movies/genres
+### /api/v1/media/movies/genres [GET]
 - route that returns all genres supported 
 - **return**:
 ```json
