@@ -37,6 +37,23 @@
 
 ---
 
+### /api/v1/media/movies/filter?page="number of page"&page-size="size of page" [POST]
+- route that returns movies that pass filter
+- **body**:
+```json
+{
+  "type": "genre/runtime ect",
+  "tags": ["action", "horror", "ect."]
+}
+```
+
+- **return**:
+```
+[Media, ...]
+```
+
+---
+
 ### /api/v1/media/series/all?page="number of page"&page-size="size of page" [GET]
 - route that returns series
 - **return**:
@@ -171,6 +188,35 @@
   "username": "<username>",
   "password": "<password>"
 }
+```
+
+---
+
+# User
+
+
+### Objects
+
+- **User:**
+```json 
+{
+  "id": "<backend_id>",
+  "username": "<username>"
+}
+```
+
+---
+
+### /api/v1/user/{id}/add-user/{id2} [POST]
+- route that sends friend request to user (adds the ids to the request table)
+
+---
+
+### /api/v1/user/{id}/friends [GET]
+- route that gets all friends of user
+- **return**:
+```json
+["User", "User", "..."]
 ```
 
 
