@@ -64,6 +64,20 @@
 
 ---
 
+### /api/v1/media/movies/genres
+- route that returns all genres supported 
+- **return**:
+```json
+[
+   {
+    "id": "Number id",
+    "title": "Genre title"
+  },
+]
+```
+
+---
+
 ### /api/v1/media/series/all?page="number of page"&page-size="size of page" [GET]
 - route that returns series
 - **return**:
