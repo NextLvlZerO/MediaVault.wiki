@@ -169,7 +169,7 @@
 ```json
 {
   "username": "<username>",
-  "password": "<password hash>"
+  "password": "<password>"
 }
 ```
 
