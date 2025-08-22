@@ -37,14 +37,24 @@
 
 ---
 
-### /api/v1/media/movies/filter?page="number of page"&page-size="size of page" [POST]
+### /api/v1/media/movies/filter [POST]
 - route that returns movies that pass filter
 - **body**:
 ```json
-{
-  "type": "genre/runtime ect",
-  "tags": ["action", "horror", "ect."]
-}
+[
+  {
+    "type": "genre",
+    "tags": ["action", "horror", "ect."]
+  },
+  {
+    "type": "price",
+    "price": "Number for max price"
+  },
+  {
+    "type": "rating",
+    "rating": "Number for min rating"
+  }
+]
 ```
 
 - **return**:
