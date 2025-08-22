@@ -17,7 +17,7 @@
 
 --- 
 
-###[DONE] /api/v1/media/movies/best-rated?page="number of page"&page-size="size of page" [GET]
+### [DONE] /api/v1/media/movies/best-rated?page="number of page"&page-size="size of page" [GET]
 - route that returns best <amount> rated movies
 - **return**:
 ```
@@ -27,7 +27,7 @@
 ---
 
 
-###[DONE] /api/v1/media/movies/all?page="number of page"&page-size="size of page" [GET]
+### [DONE] /api/v1/media/movies/all?page="number of page"&page-size="size of page" [GET]
 - route that returns movies
 - **return**:
 ```
@@ -74,7 +74,7 @@
 ---
 
 
-###[DONE] /api/v1/media/search?query="mediatitle" [GET]
+### [DONE] /api/v1/media/search?query="mediatitle" [GET]
 - route that returns 1-5 items with matching query title (maybe just check for substring)
 - **return**:
 ```
@@ -85,7 +85,7 @@
 
 # Item
 
-###[DONE] /api/v1/media/item/"id" [GET]
+### [DONE] /api/v1/media/item/"id" [GET]
 - route that returns details for media item
 - **return**: 
 ```json
@@ -104,7 +104,7 @@
 ---
 
 
-###[DONE] /api/v1/media/{id}/reviews [GET]
+### [DONE] /api/v1/media/{id}/reviews [GET]
 - route that returns all reviews for media item
 - **return**:
 ```json
@@ -120,7 +120,7 @@
 
 ---
 
-###[DONE] /api/v1/media/{id}/review/create [POST]
+### [DONE] /api/v1/media/{id}/review/create [POST]
 - route that puts new review
 - **body**:
 ```json
@@ -137,7 +137,7 @@
 
 # Watchlist
 
-###[DONE] /api/v1/user/{id}/watchlist [GET]
+### [DONE] /api/v1/user/{id}/watchlist [GET]
 - route that returns user watchlist
 - **return**:
 ```
@@ -146,7 +146,7 @@
 
 ---
 
-###[DONE] /api/v1/user/{id}/watchlist/media/{id} [PUT]
+### [DONE] /api/v1/user/{id}/watchlist/media/{id} [PUT]
 - route that adds or removes media item from watchlist (isOnWatchlist ? remove : add)
 
 ---
@@ -173,7 +173,7 @@
 
 # Login
 
-###[DONE] /api/v1/login [GET]
+### [DONE] /api/v1/login [GET]
 - route that returns 200 and jwt cookie if credentials match
 - **body**:
 ```json
@@ -185,7 +185,7 @@
 
 ---
 
-###[DONE] /api/v1/register [POST]
+### [DONE] /api/v1/register [POST]
 - route that returns 200 if credentials can be registered
 - **body**:
 ```json
@@ -212,7 +212,7 @@
 
 ---
 
-###[DONE] /api/v1/user/{id}/lend/media/{id} [POST]
+### [DONE] /api/v1/user/{id}/lend/media/{id} [POST]
 - route that lets the user lend an item
 - **body**: 
 ```json
@@ -223,7 +223,7 @@
   
 ---
 
-###[DONE] /api/v1/user/{id}/expand/media/{id} [PUT]
+### [DONE] /api/v1/user/{id}/expand/media/{id} [PUT]
 - route that lets the user expand the lending time for an item he is currently lending (needs to be checked via backend :)
 - **body**: 
 ```json
@@ -234,12 +234,12 @@
 
 ---
 
-###[DONE] /api/v1/user/{id}/add-user/{id2} [POST]
+### [DONE] /api/v1/user/{id}/add-user/{id2} [POST]
 - route that sends friend request to user (adds the ids to the request table)
 
 ---
 
-###[DONE] /api/v1/user/{id}/accept-user/{id2} [PUT]
+### [DONE] /api/v1/user/{id}/accept-user/{id2} [PUT]
 - route that accepts friend request to user (adds the ids to the friends-with table, deletes ids from request table)
 
 ---
