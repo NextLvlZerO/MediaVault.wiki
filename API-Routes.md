@@ -267,7 +267,7 @@
 
 ---
 
-#Subscription
+# Subscription
 
 ### /api/v1/subscription/types
 -route that returns all subscription types
