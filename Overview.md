@@ -46,6 +46,18 @@
 - Buy subscriptions
 - End subscriptions
 
+#### Free Tier
+- 1x lendig at a time
+- normal price
+
+#### Premium Tier
+- 5x lendings at a time
+- -15% price
+
+#### Delux Tier
+- infinite lendings at a time
+- -25% price
+
 ---
 
 # Backend
