@@ -150,7 +150,7 @@
 
 ---
 
-### /api/v1/user/{id}/media/{id}/watchlist [GET]
+### [DONE] /api/v1/user/{id}/media/{id}/watchlist [GET]
 - route that returns if media is on watchlist
 
 ### [DONE] /api/v1/user/{id}/watchlist/media/{id} [PUT]
@@ -246,8 +246,19 @@
 
 ---
 
+### /api/v1/user/{id}/remove-user/{id2} [POST]
+- route that removes friend
+
+---
+
 ### [DONE] /api/v1/user/{id}/accept-user/{id2} [PUT]
 - route that accepts friend request to user (adds the ids to the friends-with table, deletes ids from request table)
+
+---
+
+
+### /api/v1/user/{id}/deny-user/{id2} [PUT]
+- route that denies friend request to user (deletes ids from request table)
 
 ---
 
