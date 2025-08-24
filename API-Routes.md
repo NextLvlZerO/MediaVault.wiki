@@ -150,6 +150,9 @@
 
 ---
 
+### /api/v1/user/{id}/media/{id}/watchlist [GET]
+- route that returns if media is on watchlist
+
 ### [DONE] /api/v1/user/{id}/watchlist/media/{id} [PUT]
 - route that adds or removes media item from watchlist (isOnWatchlist ? remove : add)
 
