@@ -266,9 +266,16 @@
 
 # Subscription
 
-### /api/v1/subscription/types
+### /api/v1/subscription/types [GET]
 -route that returns all subscription types
 -**return**
 ```json
 ["SubscriptionType", "SubscriptionType", "..."]
 ```
+
+---
+
+### /api/v1/subscription/update/{type}/user/{id} [PUT]
+- route that updates subscription
+
+---
