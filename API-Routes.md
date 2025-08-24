@@ -6,7 +6,7 @@
 ```json 
 {
   "id": "<backend_id>",
-  "type": "<type>",
+  "type": "<type (movie/series)>",
   "title": "<title>",
   "details": "<details>",
   "poster": "<poster url (base64 mögl, aber weniger sinnvoll)>",
