@@ -17,8 +17,8 @@
 
 --- 
 
-### [DONE] /api/v1/media/movies/best-rated?page="number of page"&page-size="size of page" [GET]
-- route that returns best <amount> rated movies
+### [DONE] /api/v1/media/{type}/best-rated?page="number of page"&page-size="size of page" [GET]
+- route that returns best <amount> rated movies/series
 - **return**:
 ```
 [Media, ...]
@@ -27,8 +27,8 @@
 ---
 
 
-### [DONE] /api/v1/media/movies/all?page="number of page"&page-size="size of page" [GET]
-- route that returns movies
+### [DONE] /api/v1/media/{type}/all?page="number of page"&page-size="size of page" [GET]
+- route that returns movies/series
 - **return**:
 ```
 [Media, ...]
@@ -37,7 +37,7 @@
 
 ---
 
-### /api/v1/media/movies/filter [POST]
+### /api/v1/media/{type}/filter [POST]
 - route that returns movies that pass filter
 - **body**:
 ```json
@@ -64,7 +64,7 @@
 
 ---
 
-### /api/v1/media/movies/genres [GET]
+### /api/v1/genres/all [GET]
 - route that returns all genres supported 
 - **return**:
 ```json
@@ -77,16 +77,6 @@
 ```
 
 ---
-
-### /api/v1/media/series/all?page="number of page"&page-size="size of page" [GET]
-- route that returns series
-- **return**:
-```
-[Media, ...]
-```
-
----
-
 
 ### [DONE] /api/v1/media/search?query="mediatitle" [GET]
 - route that returns 1-5 items with matching query title (maybe just check for substring)
