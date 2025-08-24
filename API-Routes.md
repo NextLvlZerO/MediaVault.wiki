@@ -37,23 +37,16 @@
 
 ---
 
-### /api/v1/media/{type}/filter [POST]
+### [DONE] /api/v1/media/{type}/filter [POST]
 - route that returns movies that pass filter
 - **body**:
 ```json
 [
   {
-    "type": "genre",
-    "tags": ["action", "horror", "ect."]
-  },
-  {
-    "type": "price",
-    "price": "Number for max price"
-  },
-  {
-    "type": "rating",
-    "rating": "Number for min rating"
-  }
+    "genre":[String, ...],
+    "price":Double,
+    "rating":Int
+}
 ]
 ```
 
@@ -64,7 +57,7 @@
 
 ---
 
-### /api/v1/genres/all [GET]
+### [DONE] /api/v1/genre/all [GET]
 - route that returns all genres supported 
 - **return**:
 ```json
@@ -160,7 +153,7 @@
 
 # History
 
-### /api/v1/user/{id}/history [GET]
+### [DONE] /api/v1/history/user/{id}[GET]
 - route that returns user lend history
 - *media items should be dynamically added to the history when lent*
 - **return**:
@@ -169,7 +162,7 @@
 ```
 ---
 
-### /api/v1/user/{id}/currently-lending [GET]
+### [DONE] /api/v1/user/{id}/currently-lending [GET]
 - route that returns currently lending media
 - **return**:
 ```
@@ -246,7 +239,7 @@
 
 ---
 
-### /api/v1/user/{id}/remove-user/{id2} [POST]
+### [DONE] /api/v1/user/{id}/remove-user/{id2} [PUT]
 - route that removes friend
 
 ---
@@ -257,12 +250,12 @@
 ---
 
 
-### /api/v1/user/{id}/deny-user/{id2} [PUT]
+### [DONE] /api/v1/user/{id}/deny-user/{id2} [PUT]
 - route that denies friend request to user (deletes ids from request table)
 
 ---
 
-### /api/v1/user/{id}/friends [GET]
+### [DONE] /api/v1/user/{id}/friends [GET]
 - route that gets all friends of user
 - **return**:
 ```json
