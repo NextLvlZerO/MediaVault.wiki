@@ -282,7 +282,7 @@
 
 # Message
 
-### [macht zer0] /api/v1/user/{id}/message/{id} [PUT]
+### [macht zer0] /api/v1/user/{id}/message/{id} [POST]
 - **body**:
 ```json
 {
