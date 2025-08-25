@@ -279,3 +279,23 @@
 - route that updates subscription
 
 ---
+
+# Message
+
+### [macht zer0] /api/v1/user/{id}/message/{id} [PUT]
+- **body**:
+```json
+{
+   "message": "m",
+}
+```
+
+---
+
+### [macht zer0] /api/v1/user/{id}/message/{id} [GET]
+- **return**:
+```json
+[
+  Message, Message
+]
+```
