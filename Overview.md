@@ -55,7 +55,7 @@
 - -15% price
 
 #### Delux Tier
-- infinite lendings at a time
+- 10x lendings at a time
 - -25% price
 
 ---
