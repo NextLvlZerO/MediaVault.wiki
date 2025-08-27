@@ -280,6 +280,11 @@
 
 ---
 
+### /api/v1/subscription/cancel/user/{id} [PUT]
+- route that cancels subscription
+
+---
+
 # Message
 
 ### [macht zer0] /api/v1/user/{id}/message/{id} [POST]
